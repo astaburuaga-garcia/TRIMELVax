@@ -2,8 +2,8 @@
 
 Analysis scripts for the manuscript:
 
-> **[Manuscript title]**
-> [Author list]
+> **Early Neutrophil Infiltration Promotes TRIMELVax-Induced Antitumor Immunity by Linking Local Inflammation to Tumor Control**
+> Pérez-Baños et al.
 > [Journal, year, DOI]
 
 ## Data
@@ -42,10 +42,6 @@ tidyverse
 
 Both scripts print `sessionInfo()` at completion. The R environment used for the published results is recorded in the manuscript supplementary materials.
 
-## License
-
-[Specify license, e.g., MIT]
-
 ## Contact
 
-[Contact information]
+rosario.astaburuaga@charite.de
