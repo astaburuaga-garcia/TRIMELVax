@@ -10,7 +10,7 @@ Analysis scripts for the manuscript:
 
 The raw data files required to run these scripts are archived on Zenodo:
 
-[![DOI](https://zenodo.org/badge/DOI/[INSERT_DOI].svg)](https://doi.org/[INSERT_DOI])
+[![DOI](https://zenodo.org/badge/DOI/https://doi.org/10.5281/zenodo.19134075.svg)](https://doi.org/10.5281/zenodo.19134075)
 
 Download the CSV files and place them according to the directory structure described in each script header.
 
